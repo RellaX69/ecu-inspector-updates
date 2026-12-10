@@ -1,8 +1,8 @@
 {
-  "version": "0.1.12",
-  "asset": "ECU-Inspector-0.1.12.zip",
-  "sha256": "86e8ea1ea550728f6f6ee16599a8f5e173e2af317d91d855496ef2ce1201aea3",
-  "sig": "D+k7X0brp/M8wYQnLmdPBdjw3wqRPMQSvcvk+1Eu0BI02/tV0yHQPkBymQjoASP15HxwxIIWiQp8QiCIghwgDw==",
-  "date": "2026-09-29T07:49:39.311Z",
-  "notes": ""
+  "version": "0.1.13",
+  "asset": "ECU-Inspector-0.1.13.zip",
+  "sha256": "5f737b27be5b005042d162e1bc5c1a19f7316363566d9bea90257f764d1f968b",
+  "sig": "Yv2BRuQ2MoeoKuO0/VkSY8+2hTKbnPWAsojcEnCZwQ2D84FxHji3NAmXx2Hf0FtqWtrrtAptMEUeJsqxSL9FDw==",
+  "date": "2026-12-10T12:56:12.869Z",
+  "notes": "BIN лаборатория: разпознаване на ECU и версии, HEX редактор, карти 2D/3D, внасяне на A2L/DAMOS/XDF/CSV/Map Pack, сравнение на BIN файлове, история и архиви, проверка на целостта, симулация за обучение."
 }
