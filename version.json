@@ -1,8 +1,8 @@
 {
-  "version": "0.1.15",
-  "asset": "ECU-Inspector-0.1.15.zip",
-  "sha256": "3dfab28a6494e11459ffa40cfcdced2369f71cdc5baa927441d91b519d08b3cd",
-  "sig": "KtS9eQTfdoDSSv7plT5JEGMxd68C32xf+xq+0JySkWPNJqxCiUXRuzBzfViskEqpHnbbhih9edO1k1e2maTVDA==",
-  "date": "2026-12-10T14:15:08.392Z",
-  "notes": "Интелигентни карти: статус потвърдена/предполагаема/неизвестна, панел с обяснение на български, легенда и сурови↔физически. Нов раздел „Анализ на калибрациите\" с реални данни (без синтетична симулация). Редакция само на потвърдени карти. Запис с преглед (карти/клетки/байтове/SHA-256). Локална база с дефиниции по SW."
+  "version": "0.1.16",
+  "asset": "ECU-Inspector-0.1.16.zip",
+  "sha256": "eacab432df20639ba79a8fdbea9a78d9f78965ba04465e34fb94b0bb0d97543b",
+  "sig": "CWMX3382xMu3yNsxFqaoqhPbU/UGupyfcA9Cyn82JUtiDOMnKU8UGqgsSZJKUxJw6VK0filvVmuj0jyufdzZAg==",
+  "date": "2026-12-12T09:56:08.999Z",
+  "notes": "Разчитане на Security Code на Opel/GM коли, чийто EDC17 EEPROM пази кода с обърнати цифри. Когато качиш такъв файл, програмата намира кода и го показва в BIN лабораторията (Обзор) и при Отвори папка."
 }
