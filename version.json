@@ -1,8 +1,8 @@
 {
-  "version": "0.1.19",
-  "asset": "ECU-Inspector-0.1.19.zip",
-  "sha256": "ea24f126d1981aa6df3baee7ef11fee3b5b0e1b520abc3c0de18af7759e3c464",
-  "sig": "hIguTK4Kz+8gOsHUVaJdOAxgW9lCJ1nfFlRNcZi8lz9ugts94KvSxiaFw+HUxow+5lAV3chkBAzYpEKg/EAXDQ==",
-  "date": "2026-12-14T21:12:04.765Z",
+  "version": "0.1.20",
+  "asset": "ECU-Inspector-0.1.20.zip",
+  "sha256": "93029cadce989523143937deadf15a088c7022c54ab7d31a288a2585f40799ea",
+  "sig": "RT56HIbQ+kwt9yiFYnGgV+1Zm0gfjNbBf8u0rEBbS1KabLLk9QU28I05kqEsyEBoShSuZAme9hZNsar2gSQzAQ==",
+  "date": "2026-12-14T23:11:21.406Z",
   "notes": ""
 }
