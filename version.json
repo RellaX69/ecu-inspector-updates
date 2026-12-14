@@ -1,8 +1,8 @@
 {
-  "version": "0.1.16",
-  "asset": "ECU-Inspector-0.1.16.zip",
-  "sha256": "eacab432df20639ba79a8fdbea9a78d9f78965ba04465e34fb94b0bb0d97543b",
-  "sig": "CWMX3382xMu3yNsxFqaoqhPbU/UGupyfcA9Cyn82JUtiDOMnKU8UGqgsSZJKUxJw6VK0filvVmuj0jyufdzZAg==",
-  "date": "2026-12-12T09:56:08.999Z",
-  "notes": "Разчитане на Security Code на Opel/GM коли, чийто EDC17 EEPROM пази кода с обърнати цифри. Когато качиш такъв файл, програмата намира кода и го показва в BIN лабораторията (Обзор) и при Отвори папка."
+  "version": "0.1.17",
+  "asset": "ECU-Inspector-0.1.17.zip",
+  "sha256": "f94eb8f04964703d9c89bcd1823b1c76aca040c2fc9cd7be6ce969a9d2a53ad2",
+  "sig": "P0p306hxOMcgVm9TTn2xvya+SP8+ceFoiCIRQgV2Q8IVnzHgPRku7Fppy97ww3fP3lLeKcFO1mTIWBhLSvZYDg==",
+  "date": "2026-12-14T18:08:08.292Z",
+  "notes": "Поправено: Security Code се намира и в още Opel/GM EEPROM варианти (напр. където кодът е 0915 → 5190). Показва се както досега — сурово във файла и обърнат."
 }
