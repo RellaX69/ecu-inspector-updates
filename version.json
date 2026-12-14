@@ -1,8 +1,8 @@
 {
-  "version": "0.1.17",
-  "asset": "ECU-Inspector-0.1.17.zip",
-  "sha256": "f94eb8f04964703d9c89bcd1823b1c76aca040c2fc9cd7be6ce969a9d2a53ad2",
-  "sig": "P0p306hxOMcgVm9TTn2xvya+SP8+ceFoiCIRQgV2Q8IVnzHgPRku7Fppy97ww3fP3lLeKcFO1mTIWBhLSvZYDg==",
-  "date": "2026-12-14T18:08:08.292Z",
-  "notes": "Поправено: Security Code се намира и в още Opel/GM EEPROM варианти (напр. където кодът е 0915 → 5190). Показва се както досега — сурово във файла и обърнат."
+  "version": "0.1.18",
+  "asset": "ECU-Inspector-0.1.18.zip",
+  "sha256": "2aeadd8a02ca28c3912ef0ed0e3602d42926fe8c5bc3882606a7583635fb3899",
+  "sig": "7iShgmQoi7w8kxHvWr/kEY/o/p0XfCk69Sw8nKgcD/lSjGQl+zHUqgATXLUOjgQjhKYksyb+3NxB20YemaywAQ==",
+  "date": "2026-12-14T19:23:08.444Z",
+  "notes": "Нов модул „База данни\": профил на всеки физически компютър (Bosch/GM номера, индекс, SW, процесор, VIN, Security Code, оригинални файлове, снимки, склад, статус) с авто-попълване от файла. Каталог Bosch номер → модел (EDC17C59 и т.н.) и раздел „Схеми и свързване\" с внасяне на реалните схеми. Табло със статистика. Плюс: Security Code се намира и в още EEPROM варианти (0915 → 5190)."
 }
