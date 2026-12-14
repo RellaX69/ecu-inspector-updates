@@ -1,8 +1,8 @@
 {
-  "version": "0.1.18",
-  "asset": "ECU-Inspector-0.1.18.zip",
-  "sha256": "2aeadd8a02ca28c3912ef0ed0e3602d42926fe8c5bc3882606a7583635fb3899",
-  "sig": "7iShgmQoi7w8kxHvWr/kEY/o/p0XfCk69Sw8nKgcD/lSjGQl+zHUqgATXLUOjgQjhKYksyb+3NxB20YemaywAQ==",
-  "date": "2026-12-14T19:23:08.444Z",
-  "notes": "Нов модул „База данни\": профил на всеки физически компютър (Bosch/GM номера, индекс, SW, процесор, VIN, Security Code, оригинални файлове, снимки, склад, статус) с авто-попълване от файла. Каталог Bosch номер → модел (EDC17C59 и т.н.) и раздел „Схеми и свързване\" с внасяне на реалните схеми. Табло със статистика. Плюс: Security Code се намира и в още EEPROM варианти (0915 → 5190)."
+  "version": "0.1.19",
+  "asset": "ECU-Inspector-0.1.19.zip",
+  "sha256": "ea24f126d1981aa6df3baee7ef11fee3b5b0e1b520abc3c0de18af7759e3c464",
+  "sig": "hIguTK4Kz+8gOsHUVaJdOAxgW9lCJ1nfFlRNcZi8lz9ugts94KvSxiaFw+HUxow+5lAV3chkBAzYpEKg/EAXDQ==",
+  "date": "2026-12-14T21:12:04.765Z",
+  "notes": ""
 }
